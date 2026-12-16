@@ -175,6 +175,9 @@ const STAFF = [
     phoneDisplay: '+91 87788 19008',
     whatsapp: '918778819008',
     email: 'waseem@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'waseem@hilfshipping.com',
   },
   {
     slug: 'athif',
@@ -186,6 +189,9 @@ const STAFF = [
     phoneDisplay: '+91 99404 14814',
     whatsapp: '919940414814',
     email: 'athif@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'athif@hilfshipping.com',
   },
   {
     slug: 'zubair',
@@ -197,6 +203,9 @@ const STAFF = [
     phoneDisplay: '+91 89393 55291',
     whatsapp: '918939355291',
     email: 'zubair@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'zubair@hilfshipping.com',
   },
   {
     slug: 'bilal',
@@ -208,6 +217,9 @@ const STAFF = [
     phoneDisplay: '+91 72003 96622',
     whatsapp: '917200396622',
     email: 'bilal@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'bilal@hilfshipping.com',
   },
   {
     slug: 'adil',
@@ -219,6 +231,9 @@ const STAFF = [
     phoneDisplay: '+971 50 355 4408',
     whatsapp: '971503554408',
     email: 'adil@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'adil@hilfshipping.com',
   },
   {
     slug: 'ebrahim',
@@ -230,6 +245,9 @@ const STAFF = [
     phoneDisplay: '+880 1936 674342',
     whatsapp: '8801936674342',
     email: 'ebrahim@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'ebrahim@hilfshipping.com',
   },
   {
     slug: 'kawsar',
@@ -242,6 +260,9 @@ const STAFF = [
     whatsapp: '8801638538293',
     // As supplied — "kawsir", not "kawsar".
     email: 'kawsir@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'kawsir@hilfshipping.com',
   },
   {
     slug: 'hasan',
@@ -253,6 +274,9 @@ const STAFF = [
     phoneDisplay: '+880 1779 796829',
     whatsapp: '8801779796829',
     email: 'hasan@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'hasan@hilfshipping.com',
   },
   {
     slug: 'imran',
@@ -265,6 +289,9 @@ const STAFF = [
     phoneDisplay: '+880 1922 558485',
     whatsapp: '8801922558485',
     email: 'imran@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'imran@hilfshipping.com',
   },
   {
     slug: 'jamil',
@@ -277,6 +304,23 @@ const STAFF = [
     phoneDisplay: '+880 1580 286668',
     whatsapp: '8801580286668',
     email: 'jamil@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'jamil@hilfshipping.com',
+  },
+  {
+    slug: 'abdul',
+    name: 'Abdul Hakeem',
+    givenName: 'Abdul',
+    familyName: 'Hakeem',
+    role: 'Senior Accountant',
+    phone: '971543887554',
+    phoneDisplay: '+971 54 388 7554',
+    whatsapp: '971543887554',
+    email: 'abdul@hilfshipping.com',
+    // LinkedIn still to come — '' keeps the button on the card, greyed out.
+    linkedin: '',
+    teams: 'abdul@hilfshipping.com',
   },
 ];
 

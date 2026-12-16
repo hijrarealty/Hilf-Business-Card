@@ -165,6 +165,119 @@ const STAFF = [
     linkedin: 'https://www.linkedin.com/in/mohamedsaleem-taxconsultant/',
     teams: 'saleem@hilfshipping.com',
   },
+  {
+    slug: 'waseem',
+    name: 'Waseem M.A',
+    givenName: 'Waseem',
+    familyName: 'M.A',
+    role: 'Assistant Operations Executive',
+    phone: '918778819008',
+    phoneDisplay: '+91 87788 19008',
+    whatsapp: '918778819008',
+    email: 'waseem@hilfshipping.com',
+  },
+  {
+    slug: 'athif',
+    name: 'Ahmed Athif',
+    givenName: 'Ahmed',
+    familyName: 'Athif',
+    role: 'Senior Operations Executive',
+    phone: '919940414814',
+    phoneDisplay: '+91 99404 14814',
+    whatsapp: '919940414814',
+    email: 'athif@hilfshipping.com',
+  },
+  {
+    slug: 'zubair',
+    name: 'Zubair Ahamed',
+    givenName: 'Zubair',
+    familyName: 'Ahamed',
+    role: 'Senior Operations Executive',
+    phone: '918939355291',
+    phoneDisplay: '+91 89393 55291',
+    whatsapp: '918939355291',
+    email: 'zubair@hilfshipping.com',
+  },
+  {
+    slug: 'bilal',
+    name: 'Muhammad Bilal',
+    givenName: 'Muhammad',
+    familyName: 'Bilal',
+    role: 'Assistant Operations Executive',
+    phone: '917200396622',
+    phoneDisplay: '+91 72003 96622',
+    whatsapp: '917200396622',
+    email: 'bilal@hilfshipping.com',
+  },
+  {
+    slug: 'adil',
+    name: 'Adil Mairaj',
+    givenName: 'Adil',
+    familyName: 'Mairaj',
+    role: 'Accountant',
+    phone: '971503554408',
+    phoneDisplay: '+971 50 355 4408',
+    whatsapp: '971503554408',
+    email: 'adil@hilfshipping.com',
+  },
+  {
+    slug: 'ebrahim',
+    name: 'Ebrahim Khalil Rahaman',
+    givenName: 'Ebrahim Khalil',
+    familyName: 'Rahaman',
+    role: 'Operations Executive',
+    phone: '8801936674342',
+    phoneDisplay: '+880 1936 674342',
+    whatsapp: '8801936674342',
+    email: 'ebrahim@hilfshipping.com',
+  },
+  {
+    slug: 'kawsar',
+    name: 'Kawsar Ahamed',
+    givenName: 'Kawsar',
+    familyName: 'Ahamed',
+    role: 'Operations Executive',
+    phone: '8801638538293',
+    phoneDisplay: '+880 1638 538293',
+    whatsapp: '8801638538293',
+    // As supplied — "kawsir", not "kawsar".
+    email: 'kawsir@hilfshipping.com',
+  },
+  {
+    slug: 'hasan',
+    name: 'Jahidul Hasan',
+    givenName: 'Jahidul',
+    familyName: 'Hasan',
+    role: 'Senior Operations Executive',
+    phone: '8801779796829',
+    phoneDisplay: '+880 1779 796829',
+    whatsapp: '8801779796829',
+    email: 'hasan@hilfshipping.com',
+  },
+  {
+    slug: 'imran',
+    name: 'MD Al Imran',
+    givenName: 'MD Al',
+    familyName: 'Imran',
+    role: 'Accountant cum Operations Executive',
+    // Supplied without a country code; +880 (Bangladesh) assumed.
+    phone: '8801922558485',
+    phoneDisplay: '+880 1922 558485',
+    whatsapp: '8801922558485',
+    email: 'imran@hilfshipping.com',
+  },
+  {
+    slug: 'jamil',
+    name: 'Mahmud Jamil',
+    givenName: 'Mahmud',
+    familyName: 'Jamil',
+    role: 'Senior Operations Executive',
+    // Supplied without a country code; +880 (Bangladesh) assumed.
+    phone: '8801580286668',
+    phoneDisplay: '+880 1580 286668',
+    whatsapp: '8801580286668',
+    email: 'jamil@hilfshipping.com',
+  },
 ];
 
 /**
@@ -182,6 +295,9 @@ const formatNumber = (digits) => {
   }
   if (d.startsWith('91') && d.length === 12) {
     return `+91 ${d.slice(2, 7)} ${d.slice(7)}`;
+  }
+  if (d.startsWith('880') && d.length === 13) {
+    return `+880 ${d.slice(3, 7)} ${d.slice(7)}`;
   }
   return `+${d}`;
 };
